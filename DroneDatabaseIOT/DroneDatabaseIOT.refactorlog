@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="a8dad069-0eed-4910-b0a9-484d93044d62" ChangeDateTime="10/01/2025 10:06:10">
+    <Property Name="ElementName" Value="[dbo].[Capture].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Capture]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="CaptureId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="cc9f936c-7c6b-4077-9079-c95059511697" ChangeDateTime="10/01/2025 10:06:23">
+    <Property Name="ElementName" Value="[dbo].[Device].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Device]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="DeviceId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="5f4a2190-94a3-4476-b469-5a7a2cab2eba" ChangeDateTime="10/01/2025 10:06:30">
+    <Property Name="ElementName" Value="[dbo].[Known].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Known]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="DeviceId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="7f2f400d-0cfa-4690-a351-810640e72a72" ChangeDateTime="10/01/2025 10:06:36">
+    <Property Name="ElementName" Value="[dbo].[Known].[DeviceId]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Known]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="KnownId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="e79627e0-d65d-45d2-bd77-a08ef991a0d9" ChangeDateTime="10/01/2025 10:08:06">
+    <Property Name="ElementName" Value="[dbo].[Log].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Log]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="LogId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="5530f935-0818-44f6-9324-acd0a2bd9cb3" ChangeDateTime="10/01/2025 10:12:28">
+    <Property Name="ElementName" Value="[dbo].[Log].[Device]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Log]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="DeviceId" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="1bc964e3-816e-4873-8dce-71e069346ed7" ChangeDateTime="10/01/2025 10:21:13">
+    <Property Name="ElementName" Value="[dbo].[Log].[Datetime]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Log]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Timestamp" />
+  </Operation>
+</Operations>
